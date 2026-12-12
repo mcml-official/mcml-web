@@ -101,7 +101,8 @@
     "title": "Dominating vs. dominated: Concept-level generative collapse in diffusion models",
     "doi": "https://openaccess.thecvf.com/content/ACCV2026/html/Jeong_Dominating_vs._Dominated_Concept-Level_Generative_Collapse_in_Diffusion_Models_ACCV_2026_paper.html",
     "author": "H. Jeong, J.-S. Lee",
-    "arxiv": "https://arxiv.org/abs/2512.20666"
+    "arxiv": "https://arxiv.org/abs/2512.20666",
+    "pages": "273-290"
   },
   {
     "type": "Conference",
@@ -112,7 +113,8 @@
     "doi": "https://openaccess.thecvf.com/content/ACCV2026/html/Tae_DRIFT_Derailing_Denoising_Trajectories_of_Flow-Matching_VLAs_with_Adversarial_Patch_ACCV_2026_paper.html",
     "author": "H. Tae, J.-S. Lee",
     "arxiv": "https://arxiv.org/abs/2608.03207",
-    "code": "https://taehoseong.github.io/DRIFT/"
+    "code": "https://taehoseong.github.io/DRIFT/",
+    "pages": "1887-1902"
   },
   {
     "type": "Conference",
@@ -123,7 +125,8 @@
     "doi": "https://openaccess.thecvf.com/content/ACCV2026/html/Kong_Event-based_Scene_Synthesis_via_Inter-Frame_Residual_Alignment_ACCV_2026_paper.html",
     "author": "J. Kong, J.-H. Kim, J.-S. Lee",
     "arxiv": "https://arxiv.org/abs/2512.17323",
-    "code": "https://github.com/jiyun-kong/EvFRA"
+    "code": "https://github.com/jiyun-kong/EvFRA",
+    "pages": "2147-2164"
   },
   {
     "type": "Conference",
@@ -134,7 +137,8 @@
     "doi": "https://openaccess.thecvf.com/content/ACCV2026/html/Lee_SLIM_Semantic-based_Low-bitrate_Image_Compression_for_Machines_ACCV_2026_paper.html",
     "author": "H. Lee, J.-H. Kim, J.-S. Lee",
     "arxiv": "https://arxiv.org/abs/2512.18200",
-    "code": "https://github.com/mcml-official/SLIM"
+    "code": "https://github.com/mcml-official/SLIM",
+    "pages": "2165-2180"
   },
   {
     "type": "Conference",
