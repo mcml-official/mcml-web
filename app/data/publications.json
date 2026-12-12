@@ -99,6 +99,7 @@
     "month": "Dec",
     "booktitle": "Asian Conf. Computer Vision (ACCV) (oral)",
     "title": "Dominating vs. dominated: Concept-level generative collapse in diffusion models",
+    "doi": "https://openaccess.thecvf.com/content/ACCV2026/html/Jeong_Dominating_vs._Dominated_Concept-Level_Generative_Collapse_in_Diffusion_Models_ACCV_2026_paper.html",
     "author": "H. Jeong, J.-S. Lee",
     "arxiv": "https://arxiv.org/abs/2512.20666"
   },
@@ -108,8 +109,10 @@
     "month": "Dec",
     "booktitle": "Asian Conf. Computer Vision (ACCV)",
     "title": "DRIFT: Derailing denoising trajectories of flow-matching VLAs with adversarial patch attack",
+    "doi": "https://openaccess.thecvf.com/content/ACCV2026/html/Tae_DRIFT_Derailing_Denoising_Trajectories_of_Flow-Matching_VLAs_with_Adversarial_Patch_ACCV_2026_paper.html",
     "author": "H. Tae, J.-S. Lee",
-    "arxiv": "https://arxiv.org/abs/2608.03207"
+    "arxiv": "https://arxiv.org/abs/2608.03207",
+    "code": "https://taehoseong.github.io/DRIFT/"
   },
   {
     "type": "Conference",
@@ -117,8 +120,10 @@
     "month": "Dec",
     "booktitle": "Asian Conf. Computer Vision (ACCV)",
     "title": "Event-based scene synthesis via inter-frame residual alignment",
+    "doi": "https://openaccess.thecvf.com/content/ACCV2026/html/Kong_Event-based_Scene_Synthesis_via_Inter-Frame_Residual_Alignment_ACCV_2026_paper.html",
     "author": "J. Kong, J.-H. Kim, J.-S. Lee",
-    "arxiv": "https://arxiv.org/abs/2512.17323"
+    "arxiv": "https://arxiv.org/abs/2512.17323",
+    "code": "https://github.com/jiyun-kong/EvFRA"
   },
   {
     "type": "Conference",
@@ -126,8 +131,10 @@
     "month": "Dec",
     "booktitle": "Asian Conf. Computer Vision (ACCV)",
     "title": "SLIM: Semantic-based low-bitrate image compression for machines",
+    "doi": "https://openaccess.thecvf.com/content/ACCV2026/html/Lee_SLIM_Semantic-based_Low-bitrate_Image_Compression_for_Machines_ACCV_2026_paper.html",
     "author": "H. Lee, J.-H. Kim, J.-S. Lee",
-    "arxiv": "https://arxiv.org/abs/2512.18200"
+    "arxiv": "https://arxiv.org/abs/2512.18200",
+    "code": "https://github.com/mcml-official/SLIM"
   },
   {
     "type": "Conference",
