@@ -2,13 +2,6 @@
   {
     "type": "Conference",
     "year": "arxiv",
-    "title": "No channels left behind: Understanding diffusion acceleration through residual gates",
-    "author": "J. Park, J. Yu, J. Hwang, J.-S. Lee, D. Han",
-    "arxiv": "https://arxiv.org/abs/2610.40914"
-  },
-  {
-    "type": "Conference",
-    "year": "arxiv",
     "title": "Beyond transport cost: Routing differences between flow matching and optimal transport",
     "author": "E. Han, J.-S. Lee"
   },
@@ -49,6 +42,16 @@
     "title": "Impact of regularization on calibration and robustness: from the representation space perspective",
     "author": "J. Park, J. Kim, J.-S. Lee",
     "arxiv": "https://arxiv.org/abs/2410.03999"
+  },
+  {
+    "type": "Conference",
+    "year": "arxiv",
+    "title": "No channels left behind: Understanding diffusion acceleration through residual gates",
+    "author": "J. Park, J. Yu, J. Hwang, J.-S. Lee, D. Han",
+    "arxiv": "https://arxiv.org/abs/2610.40914",
+    "booktitle": "Int. Conf. Learning Representations (ICLR)",
+    "year": "2027",
+    "month": "Apr"
   },
   {
     "type": "Conference",
