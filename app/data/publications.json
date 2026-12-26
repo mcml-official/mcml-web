@@ -77,7 +77,8 @@
     "booktitle": "Winter Conf. Applications of Computer Vision (WACV)",
     "title": "Detecting and mitigating memorization in diffusion models using special tokens",
     "author": "J. Kim, J. Park, J. Hwang, J.-H. Kim, S. Kim, J.-S. Lee",
-    "doi": "https://openaccess.thecvf.com/content/WACV2027/html/Kim_Detecting_and_Mitigating_Memorization_in_Diffusion_Models_Using_Special_Tokens_WACV_2027_paper.html"
+    "doi": "https://openaccess.thecvf.com/content/WACV2027/html/Kim_Detecting_and_Mitigating_Memorization_in_Diffusion_Models_Using_Special_Tokens_WACV_2027_paper.html",
+    "pages": "2487-2496"
   },
   {
     "type": "Conference",    
